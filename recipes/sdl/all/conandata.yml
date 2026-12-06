@@ -1,4 +1,7 @@
 sources:
+  '3.4.22':
+    url: 'https://github.com/libsdl-org/SDL/archive/refs/tags/release-3.4.22.tar.gz'
+    sha256: '57f2e10625fcc9190e3393d1c28dc9162e86c72414c50fff679d3e3c3519c349'
   '3.4.20':
     url: 'https://github.com/libsdl-org/SDL/archive/refs/tags/release-3.4.20.tar.gz'
     sha256: '5cb56d4223a41283f3c2baf6f1263fba171692409ae405a50417a7c8e7e28deb'
