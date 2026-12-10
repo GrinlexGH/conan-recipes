@@ -1,4 +1,7 @@
 sources:
+  '1.4.370':
+    url: 'https://github.com/charles-lunarg/vk-bootstrap/archive/refs/tags/v1.4.370.tar.gz'
+    sha256: 'db09b6c93c653bb75b703e70cdad5011520d3dddf7c57ff0e95ad8758d585603'
   '1.4.369':
     url: 'https://github.com/charles-lunarg/vk-bootstrap/archive/refs/tags/v1.4.369.tar.gz'
     sha256: 'b3c8f2f6ce0d625ca3a8ff761ca7edd1dfac60fb497c759d0ac8f416e37ab38c'
