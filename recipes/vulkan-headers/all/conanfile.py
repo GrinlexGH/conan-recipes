@@ -8,8 +8,7 @@ required_conan_version = ">=2.20"
 
 class VulkanHeadersRecipe(ConanFile):
     name = "vulkan-headers"
-    package_type = "header-library"
-    implements = ["auto_header_only"]
+    package_type = "static-library"
     settings = "os", "arch", "compiler", "build_type"
 
     def export_sources(self):
@@ -33,6 +32,7 @@ class VulkanHeadersRecipe(ConanFile):
     def build(self):
         cmake = CMake(self)
         cmake.configure()
+        cmake.build()
 
     def package(self):
         cmake = CMake(self)
