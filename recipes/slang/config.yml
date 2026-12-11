@@ -1,4 +1,6 @@
 versions:
+  '2026.24':
+    folder: all
   '2026.23.1':
     folder: all
   '2026.22.1':
