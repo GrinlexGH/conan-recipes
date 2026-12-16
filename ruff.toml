@@ -1,0 +1,5 @@
+[lint]
+ignore = [
+    "RUF012", # Conan recipes define mutable class attributes (options, default_options, implements)
+    "I001",   # Ignore import-sorting noise in recipes
+]
