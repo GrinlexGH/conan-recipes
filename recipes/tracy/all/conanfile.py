@@ -33,10 +33,6 @@ class TracyRecipe(ConanFile):
         "no_exit": False,
     }
 
-    @property
-    def _default_reporter_str(self):
-        return str(self.options.default_reporter).strip('"')
-
     def export_sources(self):
         export_conandata_patches(self)
 
